@@ -29,7 +29,7 @@
 <img align="right" alt="Coding GIF" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 - 🎓 **B.Tech AI & Data Science** — Galgotias University *(2nd Year)*
-- 🏢 Member of **NVIDIA AI & Supercomputing Club**
+  - 🏢 Member of **Cluster Community**
 - 💼 Co-Founder of AKO Labs & ASA DXB
 - 🌍 Based in **India / Dubai**
 - 🌐 Personal site: **[alwinmathew.online](https://alwinmathew.online)**
